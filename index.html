@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaifa's Jewelry - Luxury Redefined</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<header>
+  <div class="logo">Zaifa's Jewelry</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div id="cartToggle">Cart (0)</div>
+<div id="miniCart">
+  <h3>Your Cart</h3>
+  <div id="cartItems"></div>
+  <div id="cartTotal">Total: $0</div>
+  <button id="checkoutBtn">Checkout via WhatsApp</button>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Luxury That Speaks Without Words</h1>
+    <p>Handcrafted masterpieces made for queens and icons.</p>
+    <a href="#products" class="btn-main">Shop Luxury</a>
+  </div>
+</section>
+
+<section class="section reveal" id="products">
+  <h2>Premium Collection</h2>
+  <div class="products">
+    <div class="product-card" data-name="Diamond Necklace" data-price="550">
+      <img src="https://images.unsplash.com/photo-1516637090014-cb1ab0d08fc7" alt="Diamond Necklace"/>
+      <h3>Diamond Necklace</h3>
+      <p>$550</p>
+    </div>
+    <div class="product-card" data-name="24K Gold Bracelet" data-price="320">
+      <img src="https://images.unsplash.com/photo-1520962918287-7448c2878f65" alt="24K Gold Bracelet"/>
+      <h3>24K Gold Bracelet</h3>
+      <p>$320</p>
+    </div>
+    <div class="product-card" data-name="Royal Pearl Earrings" data-price="280">
+      <img src="https://images.unsplash.com/photo-1588440942532-2f7c2cf3a3b2" alt="Royal Pearl Earrings"/>
+      <h3>Royal Pearl Earrings</h3>
+      <p>$280</p>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="about">
+  <h2>About Zaifa's Jewelry</h2>
+  <p>Zaifa's Jewelry brings timeless luxury to life through handcrafted pieces made from the world's finest materials. Each design is created with precision, passion, and elegance for those who desire the extraordinary.</p>
+</section>
+
+<section class="section reveal" id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: support@zaifasjewelry.com<br>Phone: +234 7015767301</p>
+</section>
+
+<div id="productModal">
+  <div id="modalContent">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalName"></h3>
+    <p id="modalPrice"></p>
+    <button id="modalBuyBtn" class="btn-buy">Add to Cart</button>
+  </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
